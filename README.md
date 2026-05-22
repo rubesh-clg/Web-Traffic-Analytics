@@ -58,3 +58,10 @@ Web-Traffic-Analytics/
 pip install -r requirements.txt
 jupyter notebook
 ```
+## Visualizations
+
+### Correlation Heatmap
+![Heatmap](images/correlation_heatmap.png)
+
+### Traffic Source Analysis
+![Traffic](images/traffic_sources.png)
